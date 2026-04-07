@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Lexend } from "next/font/google";
 import { PageTransition } from "@/components/page-transition";
 import { Toaster } from "@/components/toaster";
+import { AICopilot } from "@/components/AICopilot";
 import "./globals.css";
 
 const inter = Inter({
@@ -30,6 +31,7 @@ export default function RootLayout({
     <html lang="pt-BR" className={`${inter.variable} ${lexend.variable}`} suppressHydrationWarning>
       <body className="min-h-screen bg-bg-primary text-text-primary antialiased">
         <PageTransition>{children}</PageTransition>
+        <AICopilot />
         <Toaster />
       </body>
     </html>
